@@ -1,4 +1,4 @@
-Arushi Learnings
+<img width="1459" height="2268" alt="image" src="https://github.com/user-attachments/assets/be9ef124-1698-4706-b710-ae3fd6e8cba6" />Arushi Learnings
 
 This repository documents my daily learning progress, hands-on practice, and technical concepts explored during my training.
 
@@ -53,7 +53,9 @@ Java
 OOP Concepts
 
 
-15 December 2026
+
+
+15 December 2026 :
 
 Topics Learned
  1. SOLID Principles in Java
@@ -89,3 +91,41 @@ Learned the five SOLID principles used in Object-Oriented Design:
   - PayPalPayment
 - Practiced interfaces, method overriding, and runtime polymorphism.
 - Understood why abstract interface methods cannot have a body.
+
+
+16 December 2026: 
+
+
+Hands-on Java Practice
+Completed practical implementations of all five SOLID principles.
+
+Liskov Substitution Principle (LSP)
+Understood how subclasses should be substitutable for their parent classes.
+Implemented LSP using:
+Bird
+Sparrow
+Penguin
+FlyingBird interface
+Practiced inheritance and method overriding.
+
+2. Interface Segregation Principle (ISP)
+Learned why interfaces should be small and focused.
+Understood that classes should not implement unnecessary methods.
+Implemented ISP using:
+Workable interface
+Eatable interface
+Human class
+Robot class
+
+4. Dependency Inversion Principle (DIP)
+Learned how high-level modules depend on abstractions rather than concrete implementations.
+Implemented DIP using:
+Database interface
+MySQLDatabase
+PostgreSQLDatabase
+
+Practiced interface-based programming and loose coupling
+Created a single Main.java to execute all implementations.
+Practiced interfaces, inheritance, polymorphism, and method overriding.
+Organized multiple classes and interfaces within individual Java files.
+Successfully executed the Java program in IntelliJ IDEA.
