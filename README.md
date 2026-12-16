@@ -1,9 +1,3 @@
-<img width="1459" height="2268" alt="image" src="https://github.com/user-attachments/assets/be9ef124-1698-4706-b710-ae3fd6e8cba6" />Arushi Learnings
-
-This repository documents my daily learning progress, hands-on practice, and technical concepts explored during my training.
-
-
-
 Daily Learning Log
 
 
