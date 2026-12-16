@@ -93,7 +93,7 @@ Learned the five SOLID principles used in Object-Oriented Design:
 Hands-on Java Practice
 Completed practical implementations of all five SOLID principles.
 
-Liskov Substitution Principle (LSP)
+1. Liskov Substitution Principle (LSP)
 Understood how subclasses should be substitutable for their parent classes.
 Implemented LSP using:
 Bird
@@ -111,7 +111,7 @@ Eatable interface
 Human class
 Robot class
 
-4. Dependency Inversion Principle (DIP)
+3. Dependency Inversion Principle (DIP)
 Learned how high-level modules depend on abstractions rather than concrete implementations.
 Implemented DIP using:
 Database interface
