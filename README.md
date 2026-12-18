@@ -123,3 +123,35 @@ Created a single Main.java to execute all implementations.
 Practiced interfaces, inheritance, polymorphism, and method overriding.
 Organized multiple classes and interfaces within individual Java files.
 Successfully executed the Java program in IntelliJ IDEA.
+
+
+17 December 2026:
+
+Project Presentation Prep
+
+18 December 2026: 
+
+Object Oriented Programming: Four Pillars and Core Concepts
+ 
+
+Encapsulation
+Hid object state with private fields and exposed controlled access through getters and validated setters.
+Built a Student class that rejects invalid age and GPA values.
+
+Inheritance
+Used extends, super(...) constructor calls, and method overriding with @Override.
+Built an Employee hierarchy: Manager, Developer, and a multilevel Intern (Intern -> Developer -> Employee).
+Used super.method() to reuse parent logic.
+
+Polymorphism
+Compile-time polymorphism: method overloading in a PaymentProcessor class.
+Run-time polymorphism: one Payment reference calling different pay() implementations through dynamic dispatch.
+
+Abstraction
+Used an abstract class (Vehicle) with an abstract method and a concrete method.
+Used an interface (Electric) for a capability that unrelated classes can share.
+Learned the difference between abstract classes ("is-a") and interfaces ("can-do").
+
+Constructors, this, and super
+Reviewed default, parameterized, and copy-style constructors.
+Learned that this() and super() must be the first statement and cannot be used together.
