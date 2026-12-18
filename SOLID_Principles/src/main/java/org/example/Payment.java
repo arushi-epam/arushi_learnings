@@ -1,4 +1,4 @@
-package org.example;
+package org.OOPS;
 /* Practising second principle of SOLID:
  Open/Closed Principle
 

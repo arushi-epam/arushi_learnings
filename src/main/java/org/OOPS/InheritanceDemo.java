@@ -1,4 +1,4 @@
-package org.example;
+package org.OOPS;
 // Base class (superclass)
 class Employee {
     protected String name;

@@ -1,4 +1,4 @@
-package org.example;
+package org.OOPS;
 
 // Dependency Inversion Principle
 

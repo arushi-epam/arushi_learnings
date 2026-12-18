@@ -1,4 +1,4 @@
-package org.example;
+package org.OOPS;
 /* Practising first principle of SOLID:
    Single Responsibility Principle
 

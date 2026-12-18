@@ -1,4 +1,4 @@
-package org.example;
+package org.OOPS;
 
 class Student {
     private String name;
