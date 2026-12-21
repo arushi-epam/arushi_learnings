@@ -1,6 +1,7 @@
-package org.oops;
+package org.solidprinciples;
 
 public class Main {
+
     public static void main(String[] args) {
 
         // 1. Single Responsibility Principle (SRP)
@@ -35,29 +36,35 @@ public class Main {
 
         System.out.println("\n=== Liskov Substitution Principle ===");
 
-        Bird sparrow = new Sparrow();
-        sparrow.eat();
+        CloudStorage storage = new AWSStorage();
 
-        Bird penguin = new Penguin();
-        penguin.eat();
+        storage.uploadFile("employee_records.pdf");
+        storage.downloadFile("employee_records.pdf");
 
-        FlyingBird flyingBird = new Sparrow();
-        flyingBird.fly();
+        // Replacing AWSStorage with AzureStorage
+        // without changing the operations performed
 
-        Penguin penguin1 = new Penguin();
-        penguin1.swim();
+        storage = new AzureStorage();
+
+        storage.uploadFile("employee_records.pdf");
+        storage.downloadFile("employee_records.pdf");
 
 
         // 4. Interface Segregation Principle (ISP)
 
         System.out.println("\n=== Interface Segregation Principle ===");
 
-        Human human = new Human();
-        human.work();
-        human.eat();
+        Developer developer = new Developer();
+        developer.read();
+        developer.write();
 
-        Robot robot = new Robot();
-        robot.work();
+        Auditor auditor = new Auditor();
+        auditor.read();
+
+        Administrator admin = new Administrator();
+        admin.read();
+        admin.write();
+        admin.delete();
 
 
         // 5. Dependency Inversion Principle (DIP)
@@ -67,8 +74,8 @@ public class Main {
         Database mysql = new MySQLDatabase();
         mysql.save();
 
-        Database postgres = new PostgreSQLDatabase();
-        postgres.save();
+        Database mongodb = new MongoDBDatabase();
+        mongodb.save();
 
     }
 }

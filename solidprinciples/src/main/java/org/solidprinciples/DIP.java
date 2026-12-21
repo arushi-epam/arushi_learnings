@@ -1,4 +1,4 @@
-package org.oops;
+package org.solidprinciples;
 
 // Dependency Inversion Principle
 
@@ -17,6 +17,13 @@ class PostgreSQLDatabase implements Database {
 
     public void save() {
         System.out.println("Saving to PostgreSQL");
+    }
+}
+class MongoDBDatabase implements Database {
+
+    @Override
+    public void save() {
+        System.out.println("Saving data to MongoDB");
     }
 }
 
