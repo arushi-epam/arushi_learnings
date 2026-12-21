@@ -1,4 +1,4 @@
-package org.OOPS;
+package org.oops;
 
 public class Main {
     public static void main(String[] args) {

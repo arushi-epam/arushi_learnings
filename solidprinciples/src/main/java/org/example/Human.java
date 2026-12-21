@@ -1,4 +1,4 @@
-package org.OOPS;
+package org.oops;
 // Interface Segregation Principle
 
 interface Workable {

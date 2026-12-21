@@ -1,4 +1,4 @@
-package org.OOPS;
+package org.oops;
 //Liskov Substitution principle
 public class Bird {
     void eat() {
