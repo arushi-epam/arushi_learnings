@@ -1,4 +1,4 @@
-package org.OOPS;
+package org.oops;
 // PolymorphismDemo.java
 
 // Common contract (abstraction)

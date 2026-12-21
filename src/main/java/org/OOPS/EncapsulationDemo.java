@@ -1,4 +1,4 @@
-package org.OOPS;
+package org.oops;
 
 class Student {
     private String name;
@@ -72,3 +72,4 @@ public class EncapsulationDemo {
         // s.age = 10;  // Compile error: 'age' has private access
     }
 }
+
